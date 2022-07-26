@@ -1,5 +1,7 @@
 Here some basic configurations reference you can use to configure the `OAuth2Authenticator` and `OAuth2Identifier` classes.
 
+In order to work properly each provider name (like `google`, `facebook` etc.) must match the corresponding `auth_providers.name` field in the BEdita project database. [Here you can find](https://github.com/bedita/bedita/wiki/OAuth2-providers-reference) some simple reference settings to use for the most common providers.
+
 Every provider array must have these keys: 
 
 * `class` - OAuth2 class name, must be a supported provider of `league/oauth2-client`, see https://oauth2-client.thephpleague.com/providers/league/ you can use an `official` or `third-party` provider
