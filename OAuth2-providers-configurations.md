@@ -1,4 +1,5 @@
 Here some basic configurations reference you can use to configure the `OAuth2Authenticator` and `OAuth2Identifier` classes.
+
 Every provider array must have these keys: 
 
 * `class` - OAuth2 class name, must be a supported provider of `league/oauth2-client`, see https://oauth2-client.thephpleague.com/providers/league/ you can use an `official` or `third-party` provider
@@ -22,12 +23,15 @@ Every provider array must have these keys:
             ],
             // Map BEdita user fields with auth provider data
             'map' => [
-                'provider_username' => 'login',
+                'provider_username' => 'id',
+                'username' => 'login',
+                'title' => 'name', // name contains the user full name
+                'email' => 'email', // can be NULL in github
             ],
         ],
         'google' => [
             // OAuth2 class name
-            'class' => 'League\OAuth2\Client\Provider\Google',
+            'class' => '\League\OAuth2\Client\Provider\Google',
             // Provider class setup parameters
             'setup' => [
                 'clientId' => '####',
